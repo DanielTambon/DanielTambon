@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="Thanks for visiting">
+<title>Thanks for visiting</title>
+<defs><filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M0 60 L330 60 L360 30 L840 30 L870 60 L1200 60" fill="none" stroke="#1a2b4a" stroke-width="2"/>
+<path d="M0 60 L330 60 L360 30 L840 30 L870 60 L1200 60" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="70 1305" filter="url(#glow)">
+  <animate attributeName="stroke-dashoffset" from="70" to="-1225" dur="4.5s" repeatCount="indefinite"/></path>
+<path d="M0 60 L330 60 L360 30 L840 30 L870 60 L1200 60" fill="none" stroke="#a78bfa" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="40 1305" filter="url(#glow)">
+  <animate attributeName="stroke-dashoffset" from="-1225" to="40" dur="6s" repeatCount="indefinite"/></path>
+<text x="600.0" y="86" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace" font-size="16" fill="#7d8aa5">thanks for stopping by <tspan fill="#22d3ee">&lt;/&gt;</tspan> valeu pela visita</text>
+</svg>
